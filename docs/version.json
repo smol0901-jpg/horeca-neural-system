@@ -1,6 +1,6 @@
 {
-  "version": "1.20",
-  "build": "2026-12-03",
+  "version": "1.21",
+  "build": "2026-12-04",
   "channel": "demo",
-  "feature": "law status 03.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + GOST R 72957-2026 recommendatory + journals forms are recommended (no fine for form) + prep note for electronic hygiene attestation 01.09.2027"
+  "feature": "law status 04.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + bakery marking (Честный знак) volume accounting from 01.09.2026 + GOST R 72957-2026 recommendatory + journals forms are recommended (no fine for form) + prep note for electronic hygiene attestation 01.09.2027"
 }

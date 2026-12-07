@@ -1,6 +1,6 @@
 {
-  "version": "1.22",
-  "build": "2026-12-05",
+  "version": "1.24",
+  "build": "2026-12-07",
   "channel": "demo",
-  "feature": "law status 05.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + bakery marking (Честный знак) volume accounting from 01.09.2026 + GOST R 72957-2026 recommendatory + journals forms are recommended (no fine for form) + prep note for electronic hygiene attestation 01.09.2027 + recent inspection practice: unscheduled checks on complaints continue"
+  "feature": "law status 07.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + bakery marking (Честный знак) volume accounting from 01.09.2026 + GOST R 72957-2026 recommendatory + journals forms are recommended (no fine for form) + prep note for electronic hygiene attestation 01.09.2027 + recent inspection practice: unscheduled checks on complaints continue (Birobidzhan cafe closed 30d for no marking/rust fridge; Ufa enterprise 35d for unmarked products/solutions)"
 }

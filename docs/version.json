@@ -1,6 +1,6 @@
 {
-  "version": "1.25",
-  "build": "2026-12-08",
+  "version": "1.26",
+  "build": "2026-12-09",
   "channel": "demo",
-  "feature": "law status 08.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + bakery/flour marking (Честный знак) from 01.12.2026 + GOST R 72957-2026 recommendatory + journals forms are recommended + prep note for electronic hygiene attestation 01.09.2027 + recent inspection practice: unscheduled checks on complaints continue (Birobidzhan cafe closed 30d; Ufa 35d; Perm Tiflis cafe 60d for no notification/no HACCP/unmarked)"
+  "feature": "law status 09.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + bakery/flour marking (Честный знак) active from 01.12.2026 + GOST R 72957-2026 recommendatory (expansion planned) + journals forms are recommended + prep note for electronic hygiene attestation 01.09.2027 + recent inspection practice: unscheduled checks continue (Almetyevsk cafe 90d E.coli+no production control; Blagoveshchensk canteen 90d; Tula 60d unmarked)"
 }

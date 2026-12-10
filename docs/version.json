@@ -1,6 +1,6 @@
 {
-  "version": "1.26",
-  "build": "2026-12-09",
+  "version": "1.27",
+  "build": "2026-12-10",
   "channel": "demo",
-  "feature": "law status 09.12.2026 + confirmed no new SanPiN/Rospotrebnadzor changes + ready-meals draft still open until 10.12.2026 + bakery/flour marking (Честный знак) active from 01.12.2026 + GOST R 72957-2026 recommendatory (expansion planned) + journals forms are recommended + prep note for electronic hygiene attestation 01.09.2027 + recent inspection practice: unscheduled checks continue (Almetyevsk cafe 90d E.coli+no production control; Blagoveshchensk canteen 90d; Tula 60d unmarked)"
+  "feature": "law status 10.12.2026 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor changes + ready-meals draft discussion ends 10.12.2026 (does not affect classic HoReCa) + bakery/flour marking (Честный знак) active from 01.12.2026 + GOST R 72957-2026 recommendatory (132-133 dishes, expansion planned) + journals forms recommended + prep for electronic hygiene attestation 01.09.2027 + recent inspection practice: unscheduled checks continue (Almetyevsk cafe 90d E.coli + no production control; Blagoveshchensk canteen 90d E.coli in 70% swabs; Tula 60d unmarked + flow violation)"
 }

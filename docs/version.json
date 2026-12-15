@@ -1,6 +1,6 @@
 {
-  "version": "1.31",
-  "build": "2026-12-14",
+  "version": "1.32",
+  "build": "2026-12-15",
   "channel": "demo",
-  "feature": "law status 14.12.2026 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor changes + TR TS 021/2011 unchanged (standards list from 01.03.2027 / 09.03.2027) + flour/cereals marking (Chesty Znak) active from 01.12.2026 (HoReCa volume-sort) + GOST R 72957-2026 recommendatory from 01.01.2027 + electronic hygiene attestation planned 01.09.2027 + toxicological monitoring launched 03.12.2026 + recent inspection practice: unscheduled checks continue (closures 60-90d for sanitation) + New Year guidance ongoing + ready-meals draft SanPiN discussion ended 10.12.2026 (does not affect classic HoReCa)"
+  "feature": "law status 15.12.2026 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor changes for classic HoReCa + TR TS 021/2011 unchanged (standards list from 01.03.2027 / 09.03.2027) + flour/cereals marking (Chesty Znak) active from 01.12.2026 (HoReCa volume-sort) + GOST R 72957-2026 recommendatory from 01.01.2027 + electronic hygiene attestation planned 01.09.2027 + toxicological monitoring launched 03.12.2026 + recent inspection practice: unscheduled checks continue (closures 60-90d for sanitation) + regional flu restrictions do not affect HoReCa + New Year guidance ongoing + ready-meals draft SanPiN discussion ended 10.12.2026 (does not affect classic HoReCa) + hygiene journal readiness note"
 }

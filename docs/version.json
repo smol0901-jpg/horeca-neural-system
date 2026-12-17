@@ -1,6 +1,6 @@
 {
-  "version": "1.33",
-  "build": "2026-12-16",
+  "version": "1.34",
+  "build": "2026-12-17",
   "channel": "demo",
-  "feature": "law status 16.12.2026 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor changes for classic HoReCa + TR TS 021/2011 unchanged (standards list from 01.03.2027 / 09.03.2027) + flour/cereals marking (Chesty Znak) active from 01.12.2026 (HoReCa volume-sort) + GOST R 72957-2026 recommendatory from 01.01.2027 + electronic hygiene attestation planned 01.09.2027 + toxicological monitoring launched 03.12.2026 + recent inspection practice: unscheduled checks continue (example: Tula cafe closed 60d for no sinks/marking/PC/TTK/medicals) + regional flu restrictions do not affect HoReCa + New Year guidance ongoing + ready-meals draft SanPiN discussion ended 10.12.2026 (does not affect classic HoReCa) + status update with closure example"
+  "feature": "law status 17.12.2026 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor changes for classic HoReCa + TR TS 021/2011 unchanged (standards list from 01.03.2027 / 09.03.2027) + flour/cereals marking (Chesty Znak) active from 01.12.2026 (HoReCa volume-sort) + GOST R 72957-2026 recommendatory from 01.01.2027 + electronic hygiene attestation planned 01.09.2027 + toxicological monitoring launched 03.12.2026 + recent inspection practice: unscheduled checks continue (examples: Solikamsk cafe «Tashkent» closed 45d for no quality control/docs/production control; Makhachkala cafe closed 90d for no HACCP/TTK/temps/medicals; Voronezh cafe 60d) + regional flu restrictions do not affect HoReCa + New Year guidance ongoing + ready-meals draft SanPiN discussion ended 10.12.2026 (does not affect classic HoReCa) + status update with new closure examples"
 }

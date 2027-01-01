@@ -1,6 +1,6 @@
 {
-  "version": "1.47",
-  "build": "2026-12-31",
+  "version": "1.48",
+  "build": "2027-01-01",
   "channel": "demo",
-  "feature": "law status 31.12.2026 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor orders for classic HoReCa + TR TS 021/2011 unchanged + flour/cereals marking active + GOST R 72957-2026 recommendatory + electronic hygiene attestation from 01.09.2027 + recent inspection practice continues (unscheduled on complaints; Perm 18 suspensions; Tatarstan E.coli closures; Roskachestvo salads/burgers micro findings) + New Year 2h room-temp rule reminder"
+  "feature": "law status 01.01.2027 + confirmed no new SanPiN 2.3/2.4.4282-26 / Rospotrebnadzor orders for classic HoReCa + TR TS 021/2011 unchanged + flour/cereals marking active + GOST R 72957-2026 recommendatory entered into force 01.01.2027 (132 dishes) + electronic hygiene attestation from 01.09.2027 + recent inspection practice continues + New Year RPN tips (sauces before serving, 2h room-temp rule)"
 }
